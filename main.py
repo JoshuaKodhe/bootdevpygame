@@ -22,6 +22,7 @@ def main():
             if event.type == pygame.QUIT:
                 return
         screen.fill("black")
+        player_one.update(dt)
         player_one.draw(screen)
         pygame.display.flip()
         dt = clock.tick(60) / 1000
